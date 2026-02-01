@@ -1,0 +1,3 @@
+﻿  FIRST PROGRAM.cpp
+C:\Users\thinkpad\source\repos\AHMED\AHMED\FIRST PROGRAM.cpp(4,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  AHMED.vcxproj -> C:\Users\thinkpad\source\repos\AHMED\x64\Debug\AHMED.exe
